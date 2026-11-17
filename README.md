@@ -544,9 +544,9 @@ Possible `kind` results are `number`, `constant`, `symbol`, `tuple`, `generator`
 | `vcount{[n]t}`   | The number of elements `n` in a vector type
 | `cast{type,val}` | `val` converted to the given type
 | `quality{type}`  | Quality of primitive type: unsigned `'u'`, int `'i'`, or float `'f'`
-| `isfloat{type}`  | 1 if `type` is floating point and 0 otherwise
-| `issigned{type}` | 1 if `type` is signed integer and 0 otherwise
-| `isint{type}`    | 1 if `type` is integer and 0 otherwise
+| `isfloat{type}`  | 1 if `type` (or type of argument) is floating point and 0 otherwise
+| `issigned{type}` | 1 if `type` (or type of argument) is signed integer and 0 otherwise
+| `isint{type}`    | 1 if `type` (or type of argument) is integer and 0 otherwise
 | `typekind{type}` | A symbol indicating the nature of the type
 | `primtype{q, w}` | The primitive type with quality `q` and width `w`
 | `__pnt{t}`       | Pointer type with element `t`
