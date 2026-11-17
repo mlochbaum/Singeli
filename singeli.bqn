@@ -652,7 +652,6 @@ types ← {kname⇐"type"
   Quality ← ⟨tPRIM,{symbols.New ⋈⊑𝕩}, "Expected primitive type"⊸TypeErr⟩_cases
   QualErr ← "Expected type or typed value" 0 _asrtGotS ⊢
   _isQual ← {⟨tPRIM,𝔽⊑,0⟩_cases IsTyped◶QualErr‿TypeOf⍟(¬Is)}
-  IsInt ⇐ ⊑∘∊⟜"iu"_isQual
 
   Unpack ⇐ ⟨tTUP,{Unpack¨𝕩},⊢⟩_cases
   Ungather ⇐ ⟨tTUP,⊢,"Gathered argument must have a tuple type"⊸TypeErr⟩_cases
